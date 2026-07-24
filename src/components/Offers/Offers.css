@@ -1,0 +1,179 @@
+.offers {
+    padding: 100px 8%;
+    background: linear-gradient(135deg, #111, #111111);
+}
+
+.offers-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.offers-title p {
+    color: #ff6b35;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.offers-title h2 {
+    font-size: 42px;
+    color: #fff;
+}
+
+.offers-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.offer-card {
+    background: #1c1c1c;
+    border-radius: 25px;
+    padding: 35px 25px;
+    text-align: center;
+    transition: .35s;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .08);
+    position: relative;
+    overflow: hidden;
+}
+
+.offer-card::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    background: rgba(255, 107, 53, .08);
+    border-radius: 50%;
+    top: -120px;
+    right: -120px;
+}
+
+.offer-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .15);
+}
+
+.offer-icon {
+    width: 80px;
+    height: 80px;
+    margin: auto;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    background: #fff4ef;
+}
+
+.offer-card h2 {
+    font-size: 26px;
+    color: #eee;
+    margin-bottom: 15px;
+}
+
+.offer-card p {
+    color: #eee;
+    line-height: 1.6;
+    min-height: 55px;
+}
+
+.offer-card h3 {
+    margin: 25px 0;
+    padding: 12px;
+    border: 2px dashed #ff6b35;
+    border-radius: 12px;
+    color: #ff6b35;
+    letter-spacing: 2px;
+    font-size: 22px;
+}
+
+.offer-card button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 50px;
+    background: #ff6b35;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.offer-card button:hover {
+    background: #ff814f;
+    transform: scale(1.03);
+}
+
+
+/* ========= Floating Badge ========= */
+
+.offer-card::after {
+    content: "LIMITED";
+    position: absolute;
+    top: 18px;
+    right: -35px;
+    background: #ff3b30;
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 8px 40px;
+    transform: rotate(45deg);
+}
+
+
+/* ========= Animation ========= */
+
+.offer-card {
+    animation: fadeUp .7s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ========= Responsive ========= */
+
+@media(max-width:992px) {
+    .offers {
+        padding: 80px 6%;
+    }
+}
+
+@media(max-width:768px) {
+    .offers-title h2 {
+        font-size: 32px;
+    }
+    .offer-card {
+        padding: 28px 20px;
+    }
+}
+
+@media(max-width:480px) {
+    .offers {
+        padding: 70px 20px;
+    }
+    .offers-title h2 {
+        font-size: 26px;
+    }
+    .offer-card h2 {
+        font-size: 22px;
+    }
+    .offer-card h3 {
+        font-size: 18px;
+    }
+    .offer-icon {
+        width: 70px;
+        height: 70px;
+        font-size: 34px;
+    }
+}

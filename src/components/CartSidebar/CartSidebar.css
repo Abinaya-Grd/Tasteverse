@@ -1,0 +1,174 @@
+.cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 2000;
+}
+
+
+/* Sidebar */
+
+.cart-sidebar {
+    overflow-y: scroll;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 420px;
+    height: 100%;
+    background: #181818;
+    padding: 30px;
+    color: white;
+    animation: slide .4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+
+/* Header */
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+}
+
+.cart-header h2 {
+    font-size: 25px;
+}
+
+.cart-header button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* Empty */
+
+.empty {
+    text-align: center;
+    margin-top: 60px;
+    color: #aaa;
+}
+
+
+/* Cart Item */
+
+.cart-item {
+    display: flex;
+    gap: 15px;
+    background: #222;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+
+.cart-item img {
+    width: 85px;
+    height: 85px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.cart-details h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.cart-details p {
+    color: #ff6b35;
+    font-weight: 600;
+}
+
+
+/* Quantity */
+
+.quantity-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.quantity-box button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    background: #ff6b35;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.quantity-box span {
+    font-size: 18px;
+}
+
+
+/* Remove */
+
+.remove-btn {
+    margin-top: 10px;
+    border: none;
+    background: none;
+    color: #ff5555;
+    cursor: pointer;
+}
+
+
+/* Total */
+
+.cart-total {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+}
+
+.cart-total h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.cart-total button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: #ff6b35;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.cart-total button:hover {
+    background: #ff854f;
+    transform: translateY(-3px);
+}
+
+
+/* Mobile */
+
+@media(max-width:500px) {
+    .cart-sidebar {
+        width: 100%;
+        padding: 20px;
+    }
+}
